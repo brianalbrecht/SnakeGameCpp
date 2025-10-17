@@ -9,6 +9,18 @@ A classic snake game implementation in C++ with cross-platform support for Windo
 - Smooth controls using WASD or Arrow keys
 - Score tracking
 - Clean, modular architecture following SOLID principles
+- **Extensively commented for educational purposes** - perfect for learning C++!
+
+## 📚 For Students
+
+This project is **extensively commented** to help new C++ programmers learn. Every file includes detailed explanations of:
+- C++ language features (smart pointers, lambdas, const correctness, etc.)
+- Modern C++ best practices (C++11/14/17 features)
+- Design patterns and architecture principles
+- Platform-specific programming techniques
+- Algorithms and data structures
+
+**See [LEARNING_GUIDE.md](LEARNING_GUIDE.md)** for a comprehensive guide on how to study this codebase and what you can learn from each file.
 
 ## Prerequisites
 
